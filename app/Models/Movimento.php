@@ -18,7 +18,7 @@ class Movimento extends Model {
      * Permite usar: $movimento->produto
      */
 
-     public function produto(): BelongsTo{
+     public function produto(): BelongsTo{ //Pertence a []
         return $this->belongsTo(Produto::class);
      }
 }
